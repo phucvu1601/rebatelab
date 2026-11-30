@@ -1,8 +1,262 @@
 {
+  "Metadata": {
+    "homeTitle": "RebateLab – Đối tác sàn giao dịch và thông tin hoàn phí",
+    "homeDescription": "Khám phá các nền tảng giao dịch đối tác, lựa chọn đăng ký, liên kết giới thiệu và thông tin chương trình hoàn phí cùng RebateLab.",
+    "siteName": "RebateLab",
+    "aboutTitle": "Về RebateLab",
+    "aboutDescription": "Tìm hiểu vai trò của RebateLab với tư cách là nền tảng đối tác độc lập.",
+    "brokersTitle": "Khám phá các sàn đối tác",
+    "brokersDescription": "So sánh các nền tảng đối tác và tìm hiểu lựa chọn đăng ký.",
+    "brokerDetailTitle": "Thông tin giới thiệu {broker}",
+    "brokerDetailDescription": "Tìm hiểu lựa chọn đăng ký và thông tin đối tác của {broker}.",
+    "brokerNotFound": "Không tìm thấy sàn giao dịch",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faqDescription": "Giải đáp về RebateLab, sàn đối tác, liên kết giới thiệu, hoàn phí và đăng ký.",
+    "termsTitle": "Điều khoản và Điều kiện",
+    "termsDescription": "Điều khoản và điều kiện ban đầu khi sử dụng RebateLab.",
+    "privacyTitle": "Chính sách quyền riêng tư",
+    "privacyDescription": "Thông tin quyền riêng tư dành cho khách truy cập RebateLab.",
+    "riskTitle": "Cảnh báo rủi ro",
+    "riskDescription": "Thông tin quan trọng về rủi ro khi giao dịch Forex và CFD.",
+    "affiliateTitle": "Công bố liên kết đối tác",
+    "affiliateDescription": "Thông tin về quan hệ đối tác và khoản thù lao của RebateLab."
+  },
+  "Navigation": {
+    "home": "Trang chủ",
+    "brokers": "Sàn giao dịch",
+    "howItWorks": "Cách hoạt động",
+    "faq": "FAQ",
+    "about": "Giới thiệu",
+    "exploreBrokers": "Khám phá sàn",
+    "homeLabel": "Trang chủ RebateLab",
+    "primaryLabel": "Điều hướng chính",
+    "mobileLabel": "Điều hướng trên thiết bị di động",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "languageLabel": "Chọn ngôn ngữ",
+    "en": "English",
+    "vi": "Tiếng Việt"
+  },
+  "ThemeSelector": {
+    "label": "Chọn giao diện màu",
+    "light": "Sáng",
+    "dark": "Tối",
+    "system": "Theo hệ thống"
+  },
+  "Footer": {
+    "description": "Nền tảng đối tác độc lập giúp khách truy cập tìm hiểu các sàn giao dịch và lựa chọn đăng ký qua đối tác.",
+    "explore": "Khám phá",
+    "brokerDirectory": "Danh sách sàn",
+    "faq": "FAQ",
+    "about": "Giới thiệu",
+    "brokers": "Sàn giao dịch",
+    "legal": "Pháp lý",
+    "terms": "Điều khoản và Điều kiện",
+    "privacy": "Chính sách quyền riêng tư",
+    "riskDisclosure": "Cảnh báo rủi ro",
+    "affiliateDisclosure": "Công bố liên kết đối tác",
+    "riskWarningLabel": "Cảnh báo rủi ro:",
+    "riskWarning": "Giao dịch Forex và CFD tiềm ẩn rủi ro đáng kể và có thể dẫn đến mất vốn đầu tư. Việc hoàn phí phụ thuộc vào điều khoản chương trình của sàn.",
+    "copyright": "© {year} RebateLab. Bảo lưu mọi quyền."
+  },
   "HomePage": {
-    "title": "Để bắt đầu, sửa file page.tsx",
-    "description": "Bạn đang tìm điểm bắt đầu hoặc hướng dẫn thêm? Hãy truy cập <templates>Mẫu</templates> hoặc <learning>Trung tâm học tập</learning> để tìm hiểu.",
-    "deployButton": "Triển khai",
-    "docButton": "Tài liệu"
+    "eyebrow": "Nền tảng đối tác IB độc lập",
+    "headlineFirst": "Giao dịch thông minh hơn.",
+    "headlineSecond": "Nhận lại nhiều hơn.",
+    "description": "Khám phá các nền tảng giao dịch và tìm hiểu cơ hội hoàn phí hiện có thông qua mạng lưới đối tác của RebateLab.",
+    "exploreBrokers": "Khám phá sàn",
+    "howItWorksLink": "Cách hoạt động",
+    "partnerEyebrow": "Mạng lưới đối tác",
+    "partnerTitle": "Các sàn giao dịch đối tác",
+    "partnerDescription": "Khám phá mạng lưới nền tảng giao dịch đối tác của chúng tôi.",
+    "viewAllBrokers": "Xem tất cả sàn",
+    "stepsEyebrow": "Quy trình đơn giản",
+    "stepsTitle": "Cách hoạt động",
+    "steps": {
+      "choose": {
+        "title": "Chọn sàn giao dịch",
+        "description": "So sánh các nền tảng đối tác hiện có."
+      },
+      "register": {
+        "title": "Đăng ký qua RebateLab",
+        "description": "Sử dụng tùy chọn đăng ký hoặc liên kết giới thiệu đã được cấu hình."
+      },
+      "complete": {
+        "title": "Hoàn tất đăng ký",
+        "description": "Tạo và xác minh tài khoản theo yêu cầu của sàn."
+      },
+      "eligibility": {
+        "title": "Kiểm tra điều kiện",
+        "description": "Xác nhận điều kiện hoàn phí trực tiếp với chương trình của sàn."
+      }
+    },
+    "whyEyebrow": "Vì sao chọn RebateLab",
+    "whyTitle": "Thông tin rõ ràng, dễ tiếp cận",
+    "features": {
+      "access": {
+        "title": "Dễ dàng truy cập",
+        "description": "Tìm liên kết đăng ký đối tác tại một nơi."
+      },
+      "transparent": {
+        "title": "Thông tin minh bạch",
+        "description": "Hiểu rõ các điều khoản giới thiệu và hoàn phí hiện có."
+      },
+      "convenient": {
+        "title": "Đăng ký thuận tiện",
+        "description": "Truy cập liên kết, mã giới thiệu và mã QR tại một nơi."
+      }
+    },
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faqDescription": "Tìm hiểu cách sử dụng thông tin đối tác và lựa chọn giới thiệu của RebateLab.",
+    "viewFullFaq": "Xem toàn bộ FAQ"
+  },
+  "Brokers": {
+    "partnerData": "Thông tin đối tác",
+    "viewDetails": "Xem chi tiết",
+    "descriptions": {
+      "exness": "Tìm hiểu lựa chọn đăng ký Exness và thông tin đối tác hiện có.",
+      "xm": "Khám phá các phương thức đăng ký XM và thông tin chương trình đối tác.",
+      "tickmill": "Xem lựa chọn đăng ký Tickmill và tài nguyên giới thiệu.",
+      "hfm": "Tìm hiểu lựa chọn đăng ký HFM và thông tin đối tác hiện có."
+    },
+    "rebateUnavailable": "Thông tin hoàn phí chưa được cấu hình. Vui lòng xác nhận điều kiện và điều khoản trực tiếp với chương trình của sàn liên quan."
+  },
+  "BrokerDirectory": {
+    "eyebrow": "Danh sách sàn",
+    "title": "Khám phá các sàn giao dịch đối tác",
+    "description": "So sánh các nền tảng đối tác và tìm hiểu lựa chọn đăng ký."
+  },
+  "BrokerDetail": {
+    "backToBrokers": "← Tất cả sàn",
+    "officialWebsite": "Trang web chính thức",
+    "rebateInformation": "Thông tin hoàn phí",
+    "availableInformation": "Thông tin hiện có",
+    "notFound": "Không tìm thấy sàn giao dịch",
+    "referralLink": "Liên kết giới thiệu",
+    "comingSoon": "Sắp ra mắt",
+    "referralLinkUnavailable": "Liên kết giới thiệu sẽ sớm được cập nhật. Không hiển thị liên kết chưa được xác minh.",
+    "copied": "Đã sao chép",
+    "copyLink": "Sao chép liên kết",
+    "copyCode": "Sao chép mã giới thiệu",
+    "openRegistration": "Mở trang đăng ký",
+    "referralCode": "Mã giới thiệu",
+    "qrCode": "Mã QR",
+    "qrDescription": "Quét để mở liên kết giới thiệu đã được cấu hình.",
+    "qrUnavailable": "Chưa thể tạo mã QR cho đến khi có liên kết giới thiệu.",
+    "downloadPng": "Tải PNG",
+    "qrAlt": "Mã QR giới thiệu {broker}",
+    "qrComingSoon": "Sắp ra mắt"
+  },
+  "AboutPage": {
+    "eyebrow": "Về chúng tôi",
+    "title": "Nền tảng đối tác độc lập",
+    "intro": "RebateLab là nền tảng đối tác độc lập giúp khách truy cập tìm hiểu các sàn giao dịch trực tuyến và tiếp cận chương trình đăng ký đối tác hiện có.",
+    "missionDescription": "Mục tiêu của chúng tôi là giúp việc tiếp cận thông tin sàn, liên kết giới thiệu và thông tin hoàn phí trở nên đơn giản, minh bạch hơn.",
+    "missionTitle": "Sứ mệnh",
+    "principles": "Trình bày rõ ràng các lựa chọn đối tác và tài nguyên giới thiệu, đồng thời không che khuất điều khoản hay rủi ro của sàn.",
+    "affiliateTitle": "Quan hệ đối tác liên kết",
+    "affiliateDescription": "RebateLab có thể nhận thù lao khi khách truy cập đăng ký qua liên kết đối tác đã cấu hình. Điều này không khiến RebateLab trở thành sàn giao dịch hoặc đại diện cho sàn."
+  },
+  "FAQPage": {
+    "eyebrow": "Trung tâm hỗ trợ",
+    "title": "Câu hỏi thường gặp",
+    "description": "Giải đáp về cách sử dụng RebateLab và tìm hiểu thông tin đối tác."
+  },
+  "FAQs": {
+    "whatIsRebateLab": {
+      "question": "RebateLab là gì?",
+      "answer": "RebateLab là nền tảng đối tác liên kết và Introducing Broker độc lập. Nền tảng cung cấp thông tin và quyền truy cập tài nguyên đăng ký đã cấu hình; đây không phải là sàn giao dịch."
+    },
+    "whatIsIb": {
+      "question": "Introducing Broker là gì?",
+      "answer": "Introducing Broker giới thiệu khách hàng tiềm năng đến một sàn theo thỏa thuận đối tác. Sàn chịu trách nhiệm về dịch vụ tài khoản, điều kiện tham gia và các điều khoản áp dụng."
+    },
+    "whatIsRebate": {
+      "question": "Hoàn phí giao dịch là gì?",
+      "answer": "Hoàn phí giao dịch là khoản thù lao hoặc tín dụng tiềm năng được quy định trong chương trình áp dụng của sàn. Tính khả dụng và cách tính thực tế phụ thuộc vào sàn."
+    },
+    "register": {
+      "question": "Làm thế nào để đăng ký qua RebateLab?",
+      "answer": "Mở trang chi tiết của sàn và sử dụng liên kết đăng ký chính thức hoặc liên kết giới thiệu đã cấu hình. Hoàn tất quy trình xác minh danh tính và tài khoản của sàn."
+    },
+    "referralCode": {
+      "question": "Mã giới thiệu hoạt động như thế nào?",
+      "answer": "Nếu mã giới thiệu được cấu hình, hãy nhập mã trong quy trình đăng ký của sàn nếu được hỗ trợ. Việc chấp nhận và áp dụng mã phụ thuộc vào hệ thống và điều khoản của sàn."
+    },
+    "linksAvailable": {
+      "question": "Tất cả liên kết và mã giới thiệu hiện đã hoạt động chưa?",
+      "answer": "Chưa. Liên kết và mã giới thiệu chỉ hiển thị khi đã được cấu hình. Thông tin còn thiếu sẽ được đánh dấu rõ là sắp ra mắt hoặc chưa có."
+    },
+    "qrCodes": {
+      "question": "Mã QR được tạo như thế nào?",
+      "answer": "Mã QR được tạo cục bộ từ liên kết giới thiệu đã cấu hình và không chứa địa chỉ đăng ký giả."
+    },
+    "eligibility": {
+      "question": "Tôi có đủ điều kiện nhận hoàn phí không?",
+      "answer": "Điều kiện do sàn liên quan và chương trình áp dụng quyết định. RebateLab không thể đảm bảo điều kiện, khoản thanh toán hoặc kết quả."
+    },
+    "payments": {
+      "question": "Khoản thanh toán hoặc hoàn phí được xử lý như thế nào?",
+      "answer": "Phương thức và thời gian thanh toán do chương trình của sàn liên quan quyết định. Hãy xem điều khoản hiện hành trước khi đăng ký hoặc giao dịch."
+    },
+    "ibPreview": {
+      "question": "Introducing Broker là gì?",
+      "answer": "Introducing Broker giới thiệu khách hàng tiềm năng đến sàn giao dịch và có thể nhận thù lao theo thỏa thuận đối tác áp dụng."
+    },
+    "rebatePreview": {
+      "question": "Hoàn phí giao dịch là gì?",
+      "answer": "Hoàn phí giao dịch là khoản thù lao hoặc khoản hoàn lại được quy định trong chương trình đối tác hoặc hoàn phí của sàn. Điều khoản khác nhau tùy sàn."
+    },
+    "registerPreview": {
+      "question": "Làm sao để đăng ký qua RebateLab?",
+      "answer": "Chọn sàn, mở trang chi tiết và dùng liên kết đăng ký hoặc mã giới thiệu đã cấu hình nếu có."
+    },
+    "codePreview": {
+      "question": "Mã giới thiệu hoạt động như thế nào?",
+      "answer": "Nếu có mã được cấu hình, hãy nhập mã tại trường đăng ký tương ứng. Sàn quyết định mã có được chấp nhận và áp dụng hay không."
+    },
+    "isBroker": {
+      "question": "RebateLab có phải là sàn giao dịch không?",
+      "answer": "Không. RebateLab không phải sàn giao dịch, sàn chứng khoán hay đơn vị tư vấn tài chính."
+    }
+  },
+  "Legal": {
+    "eyebrow": "Thông tin pháp lý",
+    "termsTitle": "Điều khoản và Điều kiện",
+    "terms": [
+      "RebateLab là nền tảng Introducing Broker/liên kết độc lập, không phải sàn giao dịch. Nội dung chỉ nhằm mục đích cung cấp thông tin chung.",
+      "RebateLab có thể nhận thù lao từ sàn đối tác khi khách truy cập đăng ký qua liên kết giới thiệu. Không đảm bảo lợi nhuận hay kết quả đầu tư.",
+      "Giao dịch Forex và CFD tiềm ẩn rủi ro đáng kể và có thể không phù hợp với tất cả mọi người. Đòn bẩy có thể khuếch đại cả lợi nhuận lẫn thua lỗ.",
+      "Tính khả dụng và dịch vụ của sàn khác nhau tùy khu vực pháp lý. Người dùng phải đáp ứng các yêu cầu về độ tuổi và điều kiện pháp lý áp dụng, bao gồm từ đủ 18 tuổi trở lên nếu có quy định.",
+      "Đây là mẫu điều khoản ban đầu và cần được rà soát theo các khu vực pháp lý liên quan trước khi công bố."
+    ],
+    "privacyTitle": "Chính sách quyền riêng tư",
+    "privacy": [
+      "Phiên bản MVP này không yêu cầu tài khoản và không thu thập thông tin đăng nhập giao dịch. Liên kết giới thiệu có thể dẫn đến website của bên thứ ba, nơi áp dụng chính sách quyền riêng tư riêng.",
+      "Chúng tôi có thể sử dụng thông tin kỹ thuật cơ bản và cookie để vận hành trang hoặc phân tích nếu được triển khai. Cần công bố mọi hoạt động phân tích hoặc thu thập liên hệ trước khi đưa vào sử dụng chính thức.",
+      "Không gửi thông tin cá nhân nhạy cảm hoặc thông tin tài chính qua website này. Việc xác minh tài khoản và danh tính chỉ nên thực hiện trên nền tảng chính thức của sàn liên quan.",
+      "Mẫu chính sách ban đầu này cần được rà soát theo các khu vực pháp lý liên quan trước khi công bố."
+    ],
+    "riskEyebrow": "Thông tin rủi ro quan trọng",
+    "riskTitle": "Cảnh báo rủi ro",
+    "risk": [
+      "Giao dịch Forex và CFD tiềm ẩn rủi ro đáng kể và có thể không phù hợp với tất cả mọi người. Đòn bẩy có thể khuếch đại cả lợi nhuận lẫn thua lỗ, có khả năng vượt quá khoản đầu tư ban đầu.",
+      "Không đảm bảo lợi nhuận hay kết quả đầu tư. Chương trình hoàn phí hoặc đối tác không bảo vệ người dùng khỏi thua lỗ giao dịch hay bù đắp rủi ro thị trường.",
+      "Tính khả dụng và dịch vụ của sàn khác nhau tùy khu vực pháp lý. Khách truy cập nên tự tìm hiểu điều khoản hiện hành, thông tin quản lý, phí và yêu cầu đủ điều kiện của sàn.",
+      "RebateLab không phải sàn giao dịch hay đơn vị tư vấn tài chính và không cung cấp tư vấn đầu tư, pháp lý hoặc thuế."
+    ]
+  },
+  "AffiliateDisclosurePage": {
+    "eyebrow": "Minh bạch",
+    "title": "Công bố liên kết đối tác",
+    "paragraphs": [
+      "RebateLab là nền tảng IB và liên kết độc lập. Nền tảng có thể nhận thù lao hoặc hoàn phí từ sàn đối tác khi khách truy cập đăng ký hoặc giao dịch qua liên kết đối tác đã cấu hình.",
+      "Việc một sàn hoặc liên kết xuất hiện không có nghĩa RebateLab là sàn, được sàn chính thức chứng thực, hoặc đảm bảo tài khoản được chấp nhận hay đủ điều kiện nhận hoàn phí.",
+      "Điều kiện hoàn phí, thanh toán, điều kiện tài khoản và điều khoản đối tác do sàn liên quan kiểm soát và có thể thay đổi."
+    ]
+  },
+  "HeroIllustration": {
+    "alt": "Bình thí nghiệm RebateLab chứa dung dịch xanh ngọc và đồng xu vàng"
   }
 }

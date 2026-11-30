@@ -1,8 +1,262 @@
 {
+  "Metadata": {
+    "homeTitle": "RebateLab – Trading Broker Partners & Rebate Information",
+    "homeDescription": "Explore partner trading platforms, registration options, referral links, and rebate program information with RebateLab.",
+    "siteName": "RebateLab",
+    "aboutTitle": "About RebateLab",
+    "aboutDescription": "Learn about RebateLab's role as an independent partner platform.",
+    "brokersTitle": "Explore Partner Brokers",
+    "brokersDescription": "Compare partner trading platforms and explore their registration options.",
+    "brokerDetailTitle": "{broker} Referral Information",
+    "brokerDetailDescription": "Explore registration options and partner information for {broker}.",
+    "brokerNotFound": "Broker Not Found",
+    "faqTitle": "Frequently Asked Questions",
+    "faqDescription": "Answers about RebateLab, partner brokers, referrals, rebates, and registration.",
+    "termsTitle": "Terms and Conditions",
+    "termsDescription": "Initial terms and conditions for using RebateLab.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "Privacy information for RebateLab visitors.",
+    "riskTitle": "Risk Disclosure",
+    "riskDescription": "Important risk information for Forex and CFD trading.",
+    "affiliateTitle": "Affiliate Disclosure",
+    "affiliateDescription": "Disclosure of RebateLab's partner and compensation relationships."
+  },
+  "Navigation": {
+    "home": "Home",
+    "brokers": "Brokers",
+    "howItWorks": "How It Works",
+    "faq": "FAQ",
+    "about": "About",
+    "exploreBrokers": "Explore Brokers",
+    "homeLabel": "RebateLab home",
+    "primaryLabel": "Primary navigation",
+    "mobileLabel": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageLabel": "Choose language",
+    "en": "English",
+    "vi": "Vietnamese"
+  },
+  "ThemeSelector": {
+    "label": "Choose color theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "Footer": {
+    "description": "An independent partner platform helping visitors discover trading brokers and partner registration options.",
+    "explore": "Explore",
+    "brokerDirectory": "Broker Directory",
+    "faq": "FAQ",
+    "about": "About",
+    "brokers": "Brokers",
+    "legal": "Legal",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "riskDisclosure": "Risk Disclosure",
+    "affiliateDisclosure": "Affiliate Disclosure",
+    "riskWarningLabel": "Risk warning:",
+    "riskWarning": "Trading Forex and CFDs involves significant risk and may result in the loss of invested capital. Rebates are subject to broker program terms.",
+    "copyright": "© {year} RebateLab. All rights reserved."
+  },
   "HomePage": {
-    "title": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to <templates>Templates</templates> or the <learning>Learning</learning> center.",
-    "deployButton": "Deploy Now",
-    "docButton": "Documentation"
+    "eyebrow": "Independent IB partner platform",
+    "headlineFirst": "Trade Smarter.",
+    "headlineSecond": "Get More Back.",
+    "description": "Discover trading platforms and explore available rebate opportunities through RebateLab's partner network.",
+    "exploreBrokers": "Explore Brokers",
+    "howItWorksLink": "How It Works",
+    "partnerEyebrow": "Partner network",
+    "partnerTitle": "Our Partner Brokers",
+    "partnerDescription": "Explore our network of trading platform partners.",
+    "viewAllBrokers": "View all brokers",
+    "stepsEyebrow": "Simple process",
+    "stepsTitle": "How It Works",
+    "steps": {
+      "choose": {
+        "title": "Choose a Broker",
+        "description": "Compare available partner platforms."
+      },
+      "register": {
+        "title": "Register via RebateLab",
+        "description": "Use the configured referral or registration option."
+      },
+      "complete": {
+        "title": "Complete Registration",
+        "description": "Create and verify your account according to broker requirements."
+      },
+      "eligibility": {
+        "title": "Check Eligibility",
+        "description": "Confirm rebate conditions directly with the broker program."
+      }
+    },
+    "whyEyebrow": "Why RebateLab",
+    "whyTitle": "Clear access, clear information",
+    "features": {
+      "access": {
+        "title": "Easy Access",
+        "description": "Find partner registration links in one place."
+      },
+      "transparent": {
+        "title": "Transparent Information",
+        "description": "Clearly understand available referral and rebate terms."
+      },
+      "convenient": {
+        "title": "Convenient Registration",
+        "description": "Access referral links, codes, and QR codes from one place."
+      }
+    },
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Common questions",
+    "faqDescription": "Learn how RebateLab partner information and referral options work.",
+    "viewFullFaq": "View full FAQ"
+  },
+  "Brokers": {
+    "partnerData": "Partner information",
+    "viewDetails": "View Details",
+    "descriptions": {
+      "exness": "Explore Exness registration options and available partner information.",
+      "xm": "Discover XM registration pathways and partner program information.",
+      "tickmill": "View Tickmill registration options and referral resources.",
+      "hfm": "Explore HFM registration options and available partner information."
+    },
+    "rebateUnavailable": "Rebate details are not yet configured. Eligibility and terms must be confirmed directly with the applicable broker program."
+  },
+  "BrokerDirectory": {
+    "eyebrow": "Broker directory",
+    "title": "Explore Our Partner Brokers",
+    "description": "Compare partner platforms and explore their registration options."
+  },
+  "BrokerDetail": {
+    "backToBrokers": "← All brokers",
+    "officialWebsite": "Official Website",
+    "rebateInformation": "Rebate Information",
+    "availableInformation": "Available Information",
+    "notFound": "Broker Not Found",
+    "referralLink": "Referral Link",
+    "comingSoon": "Coming soon",
+    "referralLinkUnavailable": "Referral link coming soon. No unverified link is displayed.",
+    "copied": "Copied",
+    "copyLink": "Copy Link",
+    "copyCode": "Copy referral code",
+    "openRegistration": "Open Registration",
+    "referralCode": "Referral Code",
+    "qrCode": "QR Code",
+    "qrDescription": "Scan to open the configured referral URL.",
+    "qrUnavailable": "QR generation is unavailable until a referral URL is configured.",
+    "downloadPng": "Download PNG",
+    "qrAlt": "{broker} referral QR code",
+    "qrComingSoon": "Coming Soon"
+  },
+  "AboutPage": {
+    "eyebrow": "About us",
+    "title": "An independent partner platform",
+    "intro": "RebateLab is an independent partner platform that helps visitors discover online trading brokers and access available partner registration programs.",
+    "missionDescription": "Our goal is to make broker information, referral links, and rebate-related information easier to access through a simple and transparent experience.",
+    "missionTitle": "Our mission",
+    "principles": "Present partner options and referral resources clearly, without obscuring broker terms or risks.",
+    "affiliateTitle": "Affiliate relationship",
+    "affiliateDescription": "RebateLab may receive compensation when visitors register through configured partner links. This does not make RebateLab a broker or the partner firm's representative."
+  },
+  "FAQPage": {
+    "eyebrow": "Help center",
+    "title": "Frequently Asked Questions",
+    "description": "Clear answers for using RebateLab and understanding partner information."
+  },
+  "FAQs": {
+    "whatIsRebateLab": {
+      "question": "What is RebateLab?",
+      "answer": "RebateLab is an independent affiliate and Introducing Broker partner platform. It provides information and access to configured registration resources; it is not a broker or exchange."
+    },
+    "whatIsIb": {
+      "question": "What is an Introducing Broker?",
+      "answer": "An Introducing Broker refers prospective clients to a broker under a partner arrangement. The broker controls account services, eligibility, and applicable terms."
+    },
+    "whatIsRebate": {
+      "question": "What is a trading rebate?",
+      "answer": "A trading rebate is a potential compensation or credit described under a broker's applicable program. Actual availability and calculation depend on the broker."
+    },
+    "register": {
+      "question": "How do I register through RebateLab?",
+      "answer": "Open a broker's detail page and use its configured official registration or referral link. Complete the broker's own identity and account verification process."
+    },
+    "referralCode": {
+      "question": "How does the referral code work?",
+      "answer": "If a referral code is configured, enter it in the broker registration flow where supported. Acceptance and application remain subject to the broker's systems and terms."
+    },
+    "linksAvailable": {
+      "question": "Do all referral links and codes currently work?",
+      "answer": "No. Broker referral links and codes shown here are only displayed when configured. Missing information is clearly marked as coming soon or unavailable."
+    },
+    "qrCodes": {
+      "question": "How are QR codes created?",
+      "answer": "QR codes are generated locally from a configured referral URL and contain no fabricated registration destination."
+    },
+    "eligibility": {
+      "question": "Am I eligible for a rebate?",
+      "answer": "Eligibility is determined by the relevant broker and its applicable program terms. RebateLab cannot guarantee eligibility, payment, or outcomes."
+    },
+    "payments": {
+      "question": "How are payments or rebates handled?",
+      "answer": "Payment methods and timing are determined by the relevant broker program. Review its current terms before registering or trading."
+    },
+    "ibPreview": {
+      "question": "What is an Introducing Broker?",
+      "answer": "An Introducing Broker introduces prospective clients to a broker and may receive compensation under an applicable partner arrangement."
+    },
+    "rebatePreview": {
+      "question": "What is a trading rebate?",
+      "answer": "A trading rebate is a type of compensation or return described in a broker's applicable partner or rebate program. Terms vary by broker."
+    },
+    "registerPreview": {
+      "question": "How do I register through RebateLab?",
+      "answer": "Choose a broker, open its details page, and use the configured registration link or referral code when available."
+    },
+    "codePreview": {
+      "question": "How does the referral code work?",
+      "answer": "Where a code is configured, enter it in the relevant broker registration field. The broker determines whether it is accepted and how it is applied."
+    },
+    "isBroker": {
+      "question": "Is RebateLab a broker?",
+      "answer": "No. RebateLab is not a broker, exchange, or financial advisory service."
+    }
+  },
+  "Legal": {
+    "eyebrow": "Legal information",
+    "termsTitle": "Terms and Conditions",
+    "terms": [
+      "RebateLab is an independent Introducing Broker/affiliate platform, not a broker or exchange. Content is provided for general informational purposes only.",
+      "RebateLab may receive compensation from partner brokers when visitors register through referral links. No profit or investment outcome is guaranteed.",
+      "Trading Forex and CFDs involves significant risk and may not be suitable for everyone. Leverage can amplify both profits and losses.",
+      "Broker availability and services vary by jurisdiction. Users must meet applicable legal age and eligibility requirements, including being at least 18 where applicable.",
+      "These terms are an initial template and should be reviewed for the relevant jurisdictions before publication."
+    ],
+    "privacyTitle": "Privacy Policy",
+    "privacy": [
+      "This MVP does not require accounts or collect trading credentials. Referral links may lead to third-party broker websites whose privacy practices apply.",
+      "We may use basic technical information and cookies for site operation and analytics if implemented. Any analytics or contact collection should be disclosed before production use.",
+      "Do not submit sensitive personal or financial information through this website. Account and identity verification should occur only on the relevant broker's official platform.",
+      "This initial policy template should be reviewed for the relevant jurisdictions before publication."
+    ],
+    "riskEyebrow": "Important risk information",
+    "riskTitle": "Risk Disclosure",
+    "risk": [
+      "Trading Forex and CFDs involves significant risk and may not be suitable for everyone. Leverage can amplify both profits and losses, potentially exceeding the initial investment.",
+      "No profit or investment outcome is guaranteed. Rebates or partner programs do not protect users against trading losses or compensate for market risk.",
+      "Broker availability and services vary by jurisdiction. Visitors should independently review current broker terms, regulatory information, fees, and eligibility requirements.",
+      "RebateLab is not a broker or financial adviser and does not provide investment, legal, or tax advice."
+    ]
+  },
+  "AffiliateDisclosurePage": {
+    "eyebrow": "Transparency",
+    "title": "Affiliate Disclosure",
+    "paragraphs": [
+      "RebateLab is an independent IB and affiliate platform. It may receive compensation or rebates from partner brokers when visitors register or trade through configured partner links.",
+      "The presence of a broker or link does not mean RebateLab is a broker, is officially endorsed by the broker, or guarantees account acceptance or rebate eligibility.",
+      "Rebate eligibility, payments, account conditions, and partner terms are controlled by the relevant broker and may change."
+    ]
+  },
+  "HeroIllustration": {
+    "alt": "RebateLab laboratory flask with emerald liquid and golden coin"
   }
 }
