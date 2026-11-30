@@ -1,4 +1,6 @@
 "use client"
+import nextLogo from "@public/next.svg"
+import vercelLogo from "@public/vercel.svg"
 import Image from "next/image"
 import { useTranslations } from "next-intl"
 import { LocaleSelector } from "@/components/header/locale-selector"
@@ -12,7 +14,7 @@ export default function Home() {
         <div className="flex w-full justify-between">
           <Image
             className="dark:invert"
-            src="/next.svg"
+            src={nextLogo}
             alt="Next.js logo"
             width={100}
             height={20}
@@ -61,7 +63,7 @@ export default function Home() {
           >
             <Image
               className="dark:invert"
-              src="/vercel.svg"
+              src={vercelLogo}
               alt="Vercel logomark"
               width={16}
               height={16}
