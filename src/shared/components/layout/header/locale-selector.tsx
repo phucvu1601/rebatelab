@@ -1,7 +1,7 @@
 "use client"
 
 import { Check, Globe } from "lucide-react"
-import { useLocale } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
 import { usePathname, useRouter } from "@/i18n/navigation"
 import { LOCALES_AVAILABLE } from "@/i18n/routing"
 import { Button } from "@/shared/components/ui/button"
@@ -15,6 +15,7 @@ import { cn } from "@/shared/lib/utils"
 
 export function LocaleSelector() {
   const locale = useLocale()
+  const t = useTranslations("Navigation")
   const router = useRouter()
   const pathname = usePathname()
 
@@ -26,7 +27,7 @@ export function LocaleSelector() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="outline" size="icon">
+        <Button variant="outline" size="icon" aria-label={t("languageLabel")}>
           <Globe />
         </Button>
       </DropdownMenuTrigger>
@@ -45,7 +46,7 @@ export function LocaleSelector() {
               l === locale ? "bg-accent font-medium" : "",
             )}
           >
-            {l.toUpperCase()}
+            {t(l)}
             {l === locale && <Check />}
           </DropdownMenuItem>
         ))}

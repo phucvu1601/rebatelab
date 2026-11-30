@@ -1,4 +1,10 @@
+"use client"
+
+import { useTranslations } from "next-intl"
+
 export function HeroIllustration() {
+  const t = useTranslations("HeroIllustration")
+
   return (
     <div className="relative mx-auto aspect-square w-full max-w-[470px]">
       <div className="absolute inset-[12%] rounded-full bg-emerald-400/12 blur-3xl" />
@@ -9,7 +15,7 @@ export function HeroIllustration() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
-        aria-label="RebateLab laboratory flask with emerald liquid and golden coin"
+        aria-label={t("alt")}
       >
         <defs>
           <linearGradient

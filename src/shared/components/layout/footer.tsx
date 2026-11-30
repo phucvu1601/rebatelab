@@ -1,8 +1,14 @@
+"use client"
+
+import { useTranslations } from "next-intl"
 import { brokers } from "@/data/brokers"
 import { Link } from "@/i18n/navigation"
 import { RebateLogo } from "@/shared/components/icons/rebate-logo"
 
 export function Footer() {
+  const t = useTranslations("Footer")
+  const nav = useTranslations("Navigation")
+
   return (
     <footer className="border-t border-white/8 bg-[#071C19]">
       <div className="mx-auto max-w-7xl px-5 py-12 lg:px-8">
@@ -11,7 +17,7 @@ export function Footer() {
             <Link
               href="/"
               className="flex items-center gap-2.5 text-[#F4F7F5]"
-              aria-label="RebateLab home"
+              aria-label={nav("homeLabel")}
             >
               <span className="grid size-9 place-items-center rounded-xl border border-emerald-400/20 bg-emerald-400/8 text-emerald-400">
                 <RebateLogo className="size-7" />
@@ -19,26 +25,25 @@ export function Footer() {
               <span className="font-semibold">RebateLab</span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-6 text-[#A7B8AF]">
-              An independent partner platform helping visitors discover trading
-              brokers and partner registration options.
+              {t("description")}
             </p>
           </div>
           <div>
-            <h3 className="text-sm font-semibold text-white">Explore</h3>
+            <h3 className="text-sm font-semibold text-white">{t("explore")}</h3>
             <div className="mt-4 flex flex-col gap-3 text-sm">
               <Link className="text-[#A7B8AF] hover:text-white" href="/brokers">
-                Broker Directory
+                {t("brokerDirectory")}
               </Link>
               <Link className="text-[#A7B8AF] hover:text-white" href="/faq">
-                FAQ
+                {t("faq")}
               </Link>
               <Link className="text-[#A7B8AF] hover:text-white" href="/about">
-                About
+                {t("about")}
               </Link>
             </div>
           </div>
           <div>
-            <h3 className="text-sm font-semibold text-white">Brokers</h3>
+            <h3 className="text-sm font-semibold text-white">{t("brokers")}</h3>
             <div className="mt-4 flex flex-col gap-3 text-sm">
               {brokers.map((broker) => (
                 <Link
@@ -52,43 +57,42 @@ export function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="text-sm font-semibold text-white">Legal</h3>
+            <h3 className="text-sm font-semibold text-white">{t("legal")}</h3>
             <div className="mt-4 flex flex-col gap-3 text-sm">
               <Link
                 className="text-[#A7B8AF] hover:text-white"
                 href="/legal/terms"
               >
-                Terms & Conditions
+                {t("terms")}
               </Link>
               <Link
                 className="text-[#A7B8AF] hover:text-white"
                 href="/legal/privacy"
               >
-                Privacy Policy
+                {t("privacy")}
               </Link>
               <Link
                 className="text-[#A7B8AF] hover:text-white"
                 href="/legal/risk-disclosure"
               >
-                Risk Disclosure
+                {t("riskDisclosure")}
               </Link>
               <Link
                 className="text-[#A7B8AF] hover:text-white"
                 href="/affiliate-disclosure"
               >
-                Affiliate Disclosure
+                {t("affiliateDisclosure")}
               </Link>
             </div>
           </div>
         </div>
         <div className="mt-10 border-t border-white/8 pt-6 text-xs leading-5 text-[#A7B8AF]">
           <p>
-            <strong className="text-[#F0B90B]">Risk warning:</strong> Trading
-            Forex and CFDs involves significant risk and may result in the loss
-            of invested capital. Rebates are subject to broker program terms.
+            <strong className="text-[#F0B90B]">{t("riskWarningLabel")}</strong>{" "}
+            {t("riskWarning")}
           </p>
           <p className="mt-3">
-            © {new Date().getFullYear()} RebateLab. All rights reserved.
+            {t("copyright", { year: new Date().getFullYear() })}
           </p>
         </div>
       </div>

@@ -9,65 +9,51 @@ import {
   WalletCards,
 } from "lucide-react"
 import type { Metadata } from "next"
+import { getTranslations } from "next-intl/server"
 import { brokers } from "@/data/brokers"
 import { BrokerGrid } from "@/features/brokers/broker-card"
 import { FAQAccordion } from "@/features/faq/faq-accordion"
 import { HeroIllustration } from "@/features/home/hero-illustration"
 import { Link } from "@/i18n/navigation"
 
-export const metadata: Metadata = {
-  title: "RebateLab – Trading Broker Partners & Rebate Information",
-  description:
-    "Explore partner trading platforms, registration options, referral links, and rebate program information with RebateLab.",
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}): Promise<Metadata> {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: "Metadata" })
+  return {
+    title: t("homeTitle"),
+    description: t("homeDescription"),
+  }
 }
 
 const steps = [
-  [Search, "Choose a Broker", "Compare available partner platforms."],
-  [
-    MousePointerClick,
-    "Register via RebateLab",
-    "Use the configured referral or registration option.",
-  ],
-  [
-    UserRoundPlus,
-    "Complete Registration",
-    "Create and verify your account according to broker requirements.",
-  ],
-  [
-    WalletCards,
-    "Check Eligibility",
-    "Confirm rebate conditions directly with the broker program.",
-  ],
+  { icon: Search, id: "choose" },
+  { icon: MousePointerClick, id: "register" },
+  { icon: UserRoundPlus, id: "complete" },
+  { icon: WalletCards, id: "eligibility" },
 ]
 
 const faqs = [
-  [
-    "What is RebateLab?",
-    "RebateLab is an independent partner platform that helps visitors discover trading brokers and access available referral and rebate information.",
-  ],
-  [
-    "What is an Introducing Broker?",
-    "An Introducing Broker introduces prospective clients to a broker and may receive compensation under an applicable partner arrangement.",
-  ],
-  [
-    "What is a trading rebate?",
-    "A trading rebate is a type of compensation or return described in a broker's applicable partner or rebate program. Terms vary by broker.",
-  ],
-  [
-    "How do I register through RebateLab?",
-    "Choose a broker, open its details page, and use the configured registration link or referral code when available.",
-  ],
-  [
-    "How does the referral code work?",
-    "Where a code is configured, enter it in the relevant broker registration field. The broker determines whether it is accepted and how it is applied.",
-  ],
-  [
-    "Is RebateLab a broker?",
-    "No. RebateLab is not a broker, exchange, or financial advisory service.",
-  ],
+  ["whatIsRebateLab", "whatIsRebateLab"],
+  ["ibPreview", "ibPreview"],
+  ["rebatePreview", "rebatePreview"],
+  ["registerPreview", "registerPreview"],
+  ["codePreview", "codePreview"],
+  ["isBroker", "isBroker"],
 ]
 
-export default function Home() {
+export default async function Home({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}) {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: "HomePage" })
+  const faqT = await getTranslations({ locale, namespace: "FAQs" })
+
   return (
     <>
       <section className="relative overflow-hidden border-b border-white/8">
@@ -76,29 +62,28 @@ export default function Home() {
           <div className="relative z-10">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/15 bg-emerald-400/5 px-3 py-1.5 text-xs font-medium text-emerald-300">
               <BadgeCheck className="size-3.5" />
-              Independent IB partner platform
+              {t("eyebrow")}
             </div>
             <h1 className="mt-6 max-w-xl text-5xl leading-[1.05] font-semibold tracking-tight text-white sm:text-6xl">
-              Trade Smarter.
+              {t("headlineFirst")}
               <br />
-              <span className="text-[#34D399]">Get More Back.</span>
+              <span className="text-[#34D399]">{t("headlineSecond")}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-[#A7B8AF]">
-              Discover trading platforms and explore available rebate
-              opportunities through RebateLab&apos;s partner network.
+              {t("description")}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/brokers"
                 className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#10B981] px-5 text-sm font-semibold text-[#071C19] transition hover:bg-[#34D399]"
               >
-                Explore Brokers <ArrowRight className="size-4" />
+                {t("exploreBrokers")} <ArrowRight className="size-4" />
               </Link>
               <a
                 href="#how-it-works"
                 className="inline-flex h-12 items-center rounded-lg border border-white/10 bg-white/[.02] px-5 text-sm font-semibold text-white transition hover:bg-white/[.06]"
               >
-                How It Works
+                {t("howItWorksLink")}
               </a>
             </div>
           </div>
@@ -110,14 +95,12 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-8">
             <p className="text-xs font-semibold uppercase tracking-[.18em] text-emerald-400">
-              Partner network
+              {t("partnerEyebrow")}
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-white">
-              Our Partner Brokers
+              {t("partnerTitle")}
             </h2>
-            <p className="mt-3 text-[#A7B8AF]">
-              Explore our network of trading platform partners.
-            </p>
+            <p className="mt-3 text-[#A7B8AF]">{t("partnerDescription")}</p>
           </div>
           <BrokerGrid items={brokers} />
           <div className="mt-7 text-center">
@@ -125,7 +108,7 @@ export default function Home() {
               href="/brokers"
               className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300"
             >
-              View all brokers <ArrowRight className="size-4" />
+              {t("viewAllBrokers")} <ArrowRight className="size-4" />
             </Link>
           </div>
         </div>
@@ -138,18 +121,17 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-10 text-center">
             <p className="text-xs font-semibold uppercase tracking-[.18em] text-emerald-400">
-              Simple process
+              {t("stepsEyebrow")}
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-white">
-              How It Works
+              {t("stepsTitle")}
             </h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {steps.map(([Icon, title, text], index) => {
-              const StepIcon = Icon as typeof Search
+            {steps.map(({ icon: StepIcon, id: stepKey }, index) => {
               return (
                 <article
-                  key={String(title)}
+                  key={stepKey}
                   className="relative rounded-2xl border border-white/8 bg-[#102F28] p-5"
                 >
                   <div className="flex items-center justify-between">
@@ -161,10 +143,10 @@ export default function Home() {
                     </span>
                   </div>
                   <h3 className="mt-5 font-semibold text-white">
-                    {String(title)}
+                    {t(`steps.${stepKey}.title`)}
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-[#A7B8AF]">
-                    {String(text)}
+                    {t(`steps.${stepKey}.description`)}
                   </p>
                 </article>
               )
@@ -177,44 +159,31 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-9">
             <p className="text-xs font-semibold uppercase tracking-[.18em] text-emerald-400">
-              Why RebateLab
+              {t("whyEyebrow")}
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-white">
-              Clear access, clear information
+              {t("whyTitle")}
             </h2>
           </div>
           <div className="grid gap-5 md:grid-cols-3">
             {[
-              [
-                CircleCheck,
-                "Easy Access",
-                "Find partner registration links in one place.",
-              ],
-              [
-                ShieldCheck,
-                "Transparent Information",
-                "Clearly understand available referral and rebate terms.",
-              ],
-              [
-                BadgeCheck,
-                "Convenient Registration",
-                "Access referral links, codes, and QR codes from one place.",
-              ],
-            ].map(([Icon, title, text]) => {
-              const FeatureIcon = Icon as typeof CircleCheck
+              { icon: CircleCheck, id: "access" },
+              { icon: ShieldCheck, id: "transparent" },
+              { icon: BadgeCheck, id: "convenient" },
+            ].map(({ icon: FeatureIcon, id: featureKey }) => {
               return (
                 <article
-                  key={String(title)}
+                  key={featureKey}
                   className="rounded-2xl border border-white/8 bg-[#102F28] p-6"
                 >
                   <span className="grid size-11 place-items-center rounded-xl bg-emerald-400/10 text-emerald-400">
                     <FeatureIcon className="size-5" />
                   </span>
                   <h3 className="mt-5 font-semibold text-white">
-                    {String(title)}
+                    {t(`features.${featureKey}.title`)}
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-[#A7B8AF]">
-                    {String(text)}
+                    {t(`features.${featureKey}.description`)}
                   </p>
                 </article>
               )
@@ -227,23 +196,26 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[.18em] text-emerald-400">
-              FAQ
+              {t("faqEyebrow")}
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-white">
-              Common questions
+              {t("faqTitle")}
             </h2>
             <p className="mt-4 text-sm leading-7 text-[#A7B8AF]">
-              Learn how RebateLab partner information and referral options work.
+              {t("faqDescription")}
             </p>
             <Link
               href="/faq"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-emerald-400"
             >
-              View full FAQ <ArrowRight className="size-4" />
+              {t("viewFullFaq")} <ArrowRight className="size-4" />
             </Link>
           </div>
           <FAQAccordion
-            items={faqs.map(([question, answer]) => ({ question, answer }))}
+            items={faqs.map(([questionKey, answerKey]) => ({
+              question: faqT(`${questionKey}.question`),
+              answer: faqT(`${answerKey}.answer`),
+            }))}
           />
         </div>
       </section>

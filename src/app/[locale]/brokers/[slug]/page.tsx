@@ -1,6 +1,7 @@
 import { ExternalLink, Globe } from "lucide-react"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
+import { getTranslations } from "next-intl/server"
 import { brokers, getBroker } from "@/data/brokers"
 import { ReferralActions } from "@/features/brokers/referral-actions"
 import { Link } from "@/i18n/navigation"
@@ -15,16 +16,17 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>
+  params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
-  const { slug } = await params
+  const { locale, slug } = await params
   const broker = getBroker(slug)
+  const t = await getTranslations({ locale, namespace: "Metadata" })
   return broker
     ? {
-        title: `${broker.name} Referral Information`,
-        description: broker.description,
+        title: t("brokerDetailTitle", { broker: broker.name }),
+        description: t("brokerDetailDescription", { broker: broker.name }),
       }
-    : { title: "Broker Not Found" }
+    : { title: t("brokerNotFound") }
 }
 
 export default async function BrokerDetailPage({
@@ -32,9 +34,11 @@ export default async function BrokerDetailPage({
 }: {
   params: Promise<{ locale: string; slug: string }>
 }) {
-  const { slug } = await params
+  const { locale, slug } = await params
   const broker = getBroker(slug)
   if (!broker) notFound()
+  const t = await getTranslations({ locale, namespace: "BrokerDetail" })
+  const brokersT = await getTranslations({ locale, namespace: "Brokers" })
 
   return (
     <section className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
@@ -42,7 +46,7 @@ export default async function BrokerDetailPage({
         href="/brokers"
         className="text-sm text-emerald-400 hover:text-emerald-300"
       >
-        ← All brokers
+        {t("backToBrokers")}
       </Link>
       <div className="mt-6 grid gap-8 lg:grid-cols-[.9fr_1.1fr]">
         <div>
@@ -54,7 +58,7 @@ export default async function BrokerDetailPage({
               {broker.name}
             </h1>
             <p className="mt-4 text-sm leading-7 text-[#A7B8AF]">
-              {broker.description}
+              {brokersT(`descriptions.${broker.id}`)}
             </p>
             {broker.officialWebsite && (
               <a
@@ -64,22 +68,22 @@ export default async function BrokerDetailPage({
                 className="mt-5 inline-flex h-10 items-center gap-2 rounded-lg border border-white/10 px-4 text-sm font-semibold text-white hover:bg-white/5"
               >
                 <Globe className="size-4" />
-                Official Website
+                {t("officialWebsite")}
                 <ExternalLink className="size-4" />
               </a>
             )}
           </div>
           <div className="mt-5 rounded-2xl border border-white/8 bg-[#102F28] p-6">
             <p className="text-xs font-semibold uppercase tracking-[.16em] text-emerald-400">
-              Rebate Information
+              {t("rebateInformation")}
             </p>
             <p className="mt-3 text-sm leading-7 text-[#A7B8AF]">
-              {broker.rebateDescription}
+              {brokersT("rebateUnavailable")}
             </p>
             {broker.regulatoryInformation && (
               <>
                 <p className="mt-5 text-xs font-semibold uppercase tracking-[.16em] text-emerald-400">
-                  Available Information
+                  {t("availableInformation")}
                 </p>
                 <p className="mt-3 text-sm leading-7 text-[#A7B8AF]">
                   {broker.regulatoryInformation}
