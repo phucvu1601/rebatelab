@@ -2,11 +2,11 @@ import type { NextConfig } from "next"
 import createNextIntlPlugin from "next-intl/plugin"
 
 const nextConfig: NextConfig = {
-  output: "export",
-  basePath: "/rebatelab",
-  images: {
-    unoptimized: true,
-  },
+  // output: "export",
+  // basePath: "/rebatelab",
+  // images: {
+  //   unoptimized: true,
+  // },
 }
 
 const withNextIntl = createNextIntlPlugin()

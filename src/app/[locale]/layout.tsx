@@ -4,6 +4,8 @@ import { notFound } from "next/navigation"
 import { hasLocale, NextIntlClientProvider } from "next-intl"
 import { ThemeProvider } from "@/components/providers/theme-provider"
 import { routing } from "@/i18n/routing"
+import { Footer } from "@/shared/layout/footer"
+import { Navbar } from "@/shared/layout/navbar"
 import "./globals.css"
 
 const geistSans = Geist({
@@ -17,8 +19,21 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Rebate lab",
-  description: "This is a rebate lab project which is backcom platform",
+  metadataBase: new URL("https://rebatelab.io"),
+  title: {
+    default: "RebateLab – Trading Broker Partners & Rebate Information",
+    template: "%s | RebateLab",
+  },
+  description:
+    "Explore partner trading platforms, registration options, referral links, and rebate program information with RebateLab.",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://rebatelab.io",
+    siteName: "RebateLab",
+  },
+  icons: { icon: "/favicon.ico" },
+  alternates: { canonical: "https://rebatelab.io" },
 }
 
 export function generateStaticParams() {
@@ -50,7 +65,11 @@ export default async function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <NextIntlClientProvider>{children}</NextIntlClientProvider>
+          <NextIntlClientProvider>
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </NextIntlClientProvider>
         </ThemeProvider>
       </body>
     </html>
