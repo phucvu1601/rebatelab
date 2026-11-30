@@ -2,16 +2,16 @@
 
 import { Check, Globe } from "lucide-react"
 import { useLocale } from "next-intl"
-import { Button } from "@/components/ui/button"
+import { usePathname, useRouter } from "@/i18n/navigation"
+import { LOCALES_AVAILABLE } from "@/i18n/routing"
+import { Button } from "@/shared/components/ui/button"
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
-import { usePathname, useRouter } from "@/i18n/navigation"
-import { LOCALES_AVAILABLE } from "@/i18n/routing"
-import { cn } from "@/lib/utils"
+} from "@/shared/components/ui/dropdown-menu"
+import { cn } from "@/shared/lib/utils"
 
 export function LocaleSelector() {
   const locale = useLocale()

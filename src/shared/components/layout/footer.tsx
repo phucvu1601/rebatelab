@@ -1,6 +1,6 @@
 import { brokers } from "@/data/brokers"
 import { Link } from "@/i18n/navigation"
-import { RebateLogo } from "@/shared/icons/rebate-logo"
+import { RebateLogo } from "@/shared/components/icons/rebate-logo"
 
 export function Footer() {
   return (

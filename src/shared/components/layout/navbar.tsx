@@ -2,9 +2,9 @@
 
 import { Menu, X } from "lucide-react"
 import { useState } from "react"
-import { LocaleSelector } from "@/components/header/locale-selector"
 import { Link } from "@/i18n/navigation"
-import { RebateLogo } from "@/shared/icons/rebate-logo"
+import { RebateLogo } from "@/shared/components/icons/rebate-logo"
+import { LocaleSelector } from "@/shared/components/layout/header/locale-selector"
 
 const links = [
   { href: "/", label: "Home" },

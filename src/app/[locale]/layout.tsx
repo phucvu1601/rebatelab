@@ -2,10 +2,10 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { notFound } from "next/navigation"
 import { hasLocale, NextIntlClientProvider } from "next-intl"
-import { ThemeProvider } from "@/components/providers/theme-provider"
 import { routing } from "@/i18n/routing"
-import { Footer } from "@/shared/layout/footer"
-import { Navbar } from "@/shared/layout/navbar"
+import { Footer } from "@/shared/components/layout/footer"
+import { Navbar } from "@/shared/components/layout/navbar"
+import { ThemeProvider } from "@/shared/components/providers/theme-provider"
 import "./globals.css"
 
 const geistSans = Geist({
