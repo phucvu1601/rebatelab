@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "static": "shx rm -rf .preview && shx mkdir -p .preview/rebatelab && shx cp -r out/* .preview/rebatelab && serve .preview -p 3000",
+    "static": "shx rm -rf .preview && shx mkdir -p .preview && shx cp -r out/* .preview && serve .preview -p 3000",
     "typecheck": "tsc --noEmit",
     "lint": "biome lint",
     "lint:fix": "biome lint --write",
